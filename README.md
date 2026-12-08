@@ -1,4 +1,4 @@
-# Project Template: AI-Native SDLC Framework
+# AgentForge AI-Native Kit
 
 Bộ template chuẩn mực dành cho Tech Lead, Kỹ sư phần mềm và AI Agent Harness. Thiết kế để tối ưu hóa toàn bộ vòng đời phát triển phần mềm (SDLC): **Phân tích -> Thiết kế -> Lập trình -> Kiểm thử -> Triển khai -> Bảo trì**, dùng chính cho **Antigravity**, đồng thời hỗ trợ đầy đủ **Claude Code** từ cùng một nguồn cấu hình.
 
@@ -63,7 +63,7 @@ Bộ template chuẩn mực dành cho Tech Lead, Kỹ sư phần mềm và AI Ag
 ## 3. Hướng Dẫn Khởi Tạo Dự Án Mới (Quickstart)
 
 1. **Tạo repo từ template:** bật "Template repository" trong Settings của repo kit, rồi chạy
-   `gh repo create <ten-du-an> --private --template <user>/project_template --clone`.
+   `gh repo create <ten-du-an> --private --template NamIvsb02/AgentForge-AI-Native-Kit --clone`.
 2. **Chuẩn bị máy:** `node scripts/setup.mjs`. Chi tiết ở [SETUP.md](SETUP.md).
 3. **Làm theo các giai đoạn trong [KIT.md](KIT.md)** bằng skill trong Antigravity hoặc Claude Code:
    `/kickoff` → `/tech-decision` → `/architecture` → `/design-system` → `/new-module`, `/page-spec` → `/done-check`.

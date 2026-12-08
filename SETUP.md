@@ -21,7 +21,7 @@ Chạy `node scripts/setup.mjs` để kiểm tra tất cả trong một lần.
 Dự án mới tạo từ template:
 
 ```bash
-gh repo create <ten-du-an> --private --template <user>/project_template --clone
+gh repo create <ten-du-an> --private --template NamIvsb02/AgentForge-AI-Native-Kit --clone
 cd <ten-du-an>
 ```
 
