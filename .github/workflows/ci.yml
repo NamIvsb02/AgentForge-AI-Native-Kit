@@ -14,7 +14,7 @@ jobs:
     name: Quét bí mật
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
       # gitleaks-action miễn phí cho repo cá nhân. Repo thuộc organization cần secret GITLEAKS_LICENSE.
@@ -29,8 +29,8 @@ jobs:
     name: Agent và design system
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
       - name: .claude khớp .agents
@@ -43,9 +43,9 @@ jobs:
     name: Lint và build
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # Đổi cho khớp phiên bản Node trong STACK.md
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
           node-version: 24
       - name: Lint, build, kiểm tra schema
