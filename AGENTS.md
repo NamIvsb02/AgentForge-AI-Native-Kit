@@ -102,6 +102,7 @@ Endpoint chưa có trong `api-spec.md` thì chưa tính là xong. Chỉ dùng c�
 - Không đọc, in hay commit `.env` và bí mật.
 - Không tự thêm thư viện: kiểm tra `package.json` trước khi import.
 - Không dùng `--no-verify` để bỏ qua git hook.
+- Không thêm `Co-authored-by` hay bất kỳ dòng ghi nhận AI nào vào commit message và mô tả Pull Request.
 - Không nói đã chạy test hay build khi chưa chạy. Làm xong báo: file đã tạo hoặc sửa, đã kiểm tra gì, việc còn lại.
 - Người dùng nói "hướng dẫn tôi làm" thì chỉ giải thích từng bước và đưa lệnh, không tự thực hiện.
 

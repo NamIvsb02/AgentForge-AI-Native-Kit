@@ -72,6 +72,10 @@
       "Bash(git commit -n *)"
     ]
   },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "hooks": {
     "PreToolUse": [
       {
