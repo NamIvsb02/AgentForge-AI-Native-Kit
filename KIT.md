@@ -25,7 +25,7 @@ Bộ khung dựng dự án web fullstack từ con số không: chốt nghiệp v
 
 ## Bắt đầu một dự án mới
 
-1. Tạo repo từ template: bật "Template repository" trong Settings của repo kit, rồi bấm **Use this template** hoặc chạy `gh repo create <ten-du-an> --template NamIvsb02/AgentForge-AI-Native-Kit`.
+1. Tạo repo từ template: bật "Template repository" trong Settings của repo kit, rồi bấm **Use this template** hoặc chạy `gh repo create <ten-du-an> --template NamIvsb02/project-template`.
 2. Chạy `node scripts/setup.mjs` để kiểm tra công cụ, tạo `.env` và bật hook pre-commit. Chi tiết ở `SETUP.md`.
 3. Mở repo mới trong Antigravity hoặc Claude Code, gõ `/kickoff`. Agent sẽ hỏi theo từng nhóm câu hỏi và điền tài liệu giai đoạn 1.
 4. Đọc lại các file vừa điền, sửa nếu cần, rồi tự đổi `status: draft` thành `status: approved`.
