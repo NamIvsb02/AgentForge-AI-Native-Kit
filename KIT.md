@@ -101,11 +101,12 @@ Thứ tự: `/design-system` chốt giao diện, liệt kê trang trong `page-ma
 | `.githooks/pre-commit`                   | Quét bí mật bằng gitleaks, chặn commit khi `.claude/` lệch `.agents/`        |
 | `.gitleaks.toml`                         | Giữ rule mặc định, chỉ bỏ qua `.env.example` và giá trị giả                  |
 | `.gitattributes`                         | Giữ ký tự xuống dòng LF trên mọi máy                                         |
-| `.github/workflows/ci.yml`               | Quét bí mật, kiểm tra đồng bộ agent, tương phản màu, lint và build FE, BE   |
+| `.github/workflows/ci.yml`               | Quét bí mật, kiểm tra đồng bộ agent, tương phản màu, lint, build và test FE, BE |
 | `.github/pull_request_template.md`       | Mẫu PR kèm checklist Definition of Done                                      |
 | `docs/standards/definition-of-done.md`   | Tiêu chí hoàn thành, skill `/done-check` rà theo                            |
 | `docs/task/backlog.md`, `docs/dev-logs/daily-log-template.md` | Backlog chia từ story, mẫu nhật ký bàn giao |
 | `.github/ISSUE_TEMPLATE/`, `deployments.yml` | Mẫu issue; gắn link Production khi đã đặt `PRODUCTION_URL` |
+| `.github/workflows/preview.yml`          | Deploy preview FE lên Vercel cho mỗi PR, comment link vào PR, khi đã đặt secret `VERCEL_*` |
 | `.env.example`, `docker-compose.yml`     | Biến môi trường theo preset, dịch vụ local PostgreSQL, Redis, Mailpit        |
 
 ## Công cụ cần cài trên máy

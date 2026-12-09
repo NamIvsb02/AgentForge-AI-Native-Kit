@@ -25,7 +25,7 @@ Bộ template chuẩn mực dành cho Tech Lead, Kỹ sư phần mềm và AI Ag
 ├── .claude/                 # Sinh tự động từ .agents/ cho Claude Code, không sửa tay
 ├── .github/                 # GitHub workflows & templates
 │   ├── ISSUE_TEMPLATE/      # Mẫu issue: tính năng, lỗi, việc kỹ thuật, đề xuất ADR
-│   ├── workflows/           # CI và gắn link Production vào mục Deployments
+│   ├── workflows/           # CI, preview FE cho mỗi PR, gắn link Production vào mục Deployments
 │   └── pull_request_template.md
 ├── docs/                    # Tài liệu kỹ thuật dự án theo từng giai đoạn
 │   ├── business/            # Quy tắc nghiệp vụ, enum và trạng thái
